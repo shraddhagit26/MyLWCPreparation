@@ -3,6 +3,7 @@
     <apiVersion>66.0</apiVersion>
     <availableInTouch>false</availableInTouch>
     <confirmationTokenRequired>false</confirmationTokenRequired>
-    <description>Default Lightning Platform Limit Exceeded page</description>
-    <label>BandwidthExceeded</label>
+git remote add origin https://github.com/shraddhagit26/my-test-repo.git
+git branch -M main
+git push -u origin main    <label>BandwidthExceeded</label>
 </ApexPage>
